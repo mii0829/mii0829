@@ -7,7 +7,7 @@
 </h3>
 
 <p align="center">
-  <img src="./images/matsuken.png" alt="香乃佳" width="100" height="100">
+  <img src="./images/niko.jpeg" alt="香乃佳" width="100" height="100">
 </p>
 
 - 🔭 My purpose is "to transform the movement of people and goods by using IT".
