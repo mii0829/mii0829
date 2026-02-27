@@ -10,10 +10,9 @@
   <img src="./images/niko.jpeg" alt="香乃佳" width="100" height="100">
 </p>
 
-- 🔭 My purpose is "to transform the movement of people and goods by using IT".
+- 🔭 My purpose is "to transform people and goods by using IT".
 
 - 🌱 I’m currently learning "ruby", "Data Science" and "Tourism DX".
 
-- 📫 How to reach me **kanokanosakusaku@gmail.com**
+- 📫 How to reach me **kanokanosakusaku@gmail.com**, **https://www.linkedin.com/in/kanoka-sakurai/**
 
-- 🐰 I love rabbits!!!
